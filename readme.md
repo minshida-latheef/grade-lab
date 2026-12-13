@@ -17,6 +17,7 @@ A clean, dark-mode CSS linear gradient generator built with vanilla HTML, CSS, a
 \- \*\*One-Click CSS Copy:\*\* Copies the ready-to-use CSS `background` rule straight to your clipboard.
 
 
+[click to view](https://minshida-latheef.github.io/grade-lab/)
 
 \## Getting Started
 
