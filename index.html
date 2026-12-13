@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GradLab | CSS Gradient Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>GradLab</h1>
+
+    <div id="preview" class="preview"></div>
+
+    <div class="controls">
+      <div class="color-pickers">
+        <label>
+          <span>Color 1</span>
+          <input type="color" id="color1" value="#38bdf8">
+        </label>
+        <label>
+          <span>Color 2</span>
+          <input type="color" id="color2" value="#a855f7">
+        </label>
+      </div>
+
+      <div class="angle-control">
+        <div class="angle-header">
+          <label for="angle">Angle</label>
+          <span id="angle-val">135°</span>
+        </div>
+        <input type="range" id="angle" min="0" max="360" value="135">
+      </div>
+    </div>
+
+    <div class="code-box">
+      <code id="css-code">background: linear-gradient(135deg, #38bdf8, #a855f7);</code>
+    </div>
+
+    <div class="actions">
+      <button id="random-btn" class="secondary">Randomize</button>
+      <button id="copy-btn" class="primary">Copy CSS</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
